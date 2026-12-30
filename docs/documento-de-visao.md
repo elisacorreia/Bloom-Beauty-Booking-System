@@ -2,8 +2,8 @@
 
 **Projeto:** Bloom — Beauty Booking System  
 **Autora:** Elisa Correia Visconde
-**Versão:** 1.0  
-**Data:** 15/12/2026  
+**Versão:** 1.1  
+**Data:** 30/12/2026  
 **Status:** Aprovado
 
 ## 1. Introdução
@@ -139,6 +139,7 @@ Suas principais funcionalidades serão:
 - Associação de serviços aos profissionais habilitados.
 - Configuração do expediente do estabelecimento.
 - Configuração da disponibilidade dos profissionais.
+- Configuração dos dias e horários do expediente administrativo, independentemente do horário de funcionamento do salão.
 - Bloqueio de horários indisponíveis.
 
 ### 6.4. Agendamento inteligente
@@ -174,7 +175,7 @@ O cliente poderá combinar escolhas manuais e automáticas de profissionais em u
 | F09 | Gestão de serviços | Permitir o gerenciamento dos serviços oferecidos pelo salão. |
 | F10 | Gestão de clientes | Permitir o gerenciamento das informações dos clientes cadastrados. |
 | F11 | Gestão de disponibilidade | Controlar expedientes, horários disponíveis e bloqueios. |
-| F12 | Controle de solicitações | Gerenciar aprovação, recusa e expiração automática de solicitações. |
+| F12 | Controle de solicitações | Gerenciar aprovação, recusa, expiração automática de solicitações e consideração do expediente administrativo no cálculo do prazo de expiração. |
 
 ## 8. Principais regras de negócio
 
@@ -183,7 +184,8 @@ O cliente poderá combinar escolhas manuais e automáticas de profissionais em u
 - O cliente deverá possuir uma conta para realizar agendamentos online.
 - Agendamentos solicitados online dependerão de aprovação administrativa.
 - Solicitações pendentes deverão reservar os horários envolvidos.
-- Solicitações pendentes expirarão após duas horas de sua criação ou ao chegar o horário de início do atendimento, o que ocorrer primeiro.
+- Os agendamentos pendentes expiram após duas horas corridas, contadas a partir da solicitação, quando realizada durante o expediente administrativo, ou a partir da próxima abertura administrativa, quando realizada fora do expediente.
+- Caso o horário de início do atendimento seja atingido antes do término do prazo de aprovação, o agendamento deverá expirar imediatamente.
 - Agendamentos registrados pelo administrador serão confirmados imediatamente, desde que exista disponibilidade.
 - O cliente poderá cancelar ou reagendar atendimentos com antecedência mínima de duas horas.
 - O reagendamento de atendimentos confirmados não exigirá nova aprovação quando houver disponibilidade.
@@ -307,3 +309,4 @@ A evolução do sistema poderá considerar novas funcionalidades conforme a iden
 | Versão | Data | Autora | Descrição |
 |---|---|---|---|
 | 1.0 | 15/12/2026 | Elisa Correia Visconde | Elaboração inicial do Documento de Visão a partir das rodadas de elicitação de requisitos. |
+| 1.1 | 30/12/2026 | Elisa Correia Visconde | Atualização da regra de expiração dos agendamentos pendentes e inclusão da configuração do expediente administrativo. |

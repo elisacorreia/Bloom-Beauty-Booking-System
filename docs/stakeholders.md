@@ -2,7 +2,7 @@
 
 **Projeto:** Bloom — Beauty Booking System  
 **Autora:** Elisa Correia Visconde 
-**Versão:** 1.0
+**Versão:** 1.1
 **Data:** 30/12/2026
 **Status:** Aprovado
 
@@ -46,6 +46,7 @@ A identificação dos stakeholders servirá como referência para a elicitação
 - Cancelar ou reagendar atendimentos.
 - Consultar seu histórico de serviços realizados.
 
+
 **Expectativas:**
 
 - Interface intuitiva e responsiva.
@@ -72,6 +73,7 @@ A identificação dos stakeholders servirá como referência para a elicitação
 - Definir a compatibilidade entre serviços.
 - Registrar agendamentos presenciais e telefônicos.
 - Atualizar o status dos atendimentos.
+- Configurar e manter atualizado o expediente administrativo.
 
 **Necessidades:**
 
@@ -82,6 +84,7 @@ A identificação dos stakeholders servirá como referência para a elicitação
 - Gerenciar clientes, profissionais e serviços.
 - Configurar restrições de atendimento.
 - Consultar informações sobre os atendimentos realizados.
+- Configurar o expediente administrativo independentemente dos horários de funcionamento do salão.
 
 **Expectativas:**
 
@@ -196,6 +199,7 @@ Embora seja impactado diretamente pelas decisões do sistema, o profissional nã
 | NE017 | ST004 | Possuir requisitos documentados e rastreáveis. |
 | NE018 | ST004 | Garantir a qualidade técnica e a manutenibilidade do sistema. |
 | NE019 | ST004 | Controlar a evolução do escopo do produto. |
+| NE020 | ST002 | Configurar o expediente administrativo para adequar o início do prazo de aprovação das solicitações. |
 
 ## 6. Atores do sistema
 
@@ -223,3 +227,4 @@ A desenvolvedora também não será considerada um ator das funcionalidades de n
 | Versão | Data | Autora | Descrição |
 |---|---|---|---|
 | 1.0 | 30/12/2026 | Elisa Correia Visconde | Identificação e caracterização inicial dos stakeholders do Bloom. |
+| 1.1 | 30/12/2026 | Elisa Correia Visconde | Inclusão da necessidade e responsabilidade relacionadas à configuração do expediente administrativo. |
