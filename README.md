@@ -108,7 +108,7 @@ A documentação será disponibilizada progressivamente no diretório `docs/`.
 - [x] Elicitação inicial de requisitos
 - [x] Documento de Visão
 - [x] Validação do Documento de Stakeholders
-- [ ] Especificação detalhada dos requisitos
+- [x] Especificação detalhada dos requisitos
 - [ ] Prototipação das interfaces
 - [ ] Modelagem do banco de dados
 - [ ] Definição da arquitetura
