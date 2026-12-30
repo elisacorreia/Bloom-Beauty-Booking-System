@@ -107,7 +107,7 @@ A documentação será disponibilizada progressivamente no diretório `docs/`.
 - [x] Definição da stack tecnológica
 - [x] Elicitação inicial de requisitos
 - [x] Documento de Visão
-- [ ] Validação do Documento de Stakeholders
+- [x] Validação do Documento de Stakeholders
 - [ ] Especificação detalhada dos requisitos
 - [ ] Prototipação das interfaces
 - [ ] Modelagem do banco de dados
