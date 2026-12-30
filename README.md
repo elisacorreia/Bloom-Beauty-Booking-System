@@ -73,6 +73,14 @@ A identidade visual do Bloom é inspirada na delicadeza, no autocuidado e na nat
 | Off-white | `#F3F2EE` |
 | Grafite | `#35302F` |
 
+## Design e prototipação
+
+As interfaces do Bloom são planejadas e
+prototipadas no Figma, seguindo a identidade
+visual e os requisitos do projeto.
+
+[🎨 Acessar projeto no Figma](https://www.figma.com/design/PYIvAhblw6jr8wFYvOYp0p/Bloom?node-id=0-1)
+
 ## Engenharia de Software
 
 O desenvolvimento do Bloom segue um processo estruturado de Engenharia de Software, contemplando desde a definição do problema até a implementação e validação do produto.
